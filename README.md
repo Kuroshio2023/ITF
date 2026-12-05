@@ -27,14 +27,7 @@ reasons. In this README:
 These legacy names are intentional. Do not rename the JSON tags or aggregation keys unless
 you also update `aggregate_itf_5runs.py`.
 
-## Cache/log note
 
-The previous `cache/` result JSONs and `logs/` from the ITF runs have been deleted. This
-repository does **not** ship precomputed FiCS/Sparse_FiCS result caches or run logs.
-`cache/` and `logs/` are generated directories. You must run the pipeline (or restore your
-own caches) before aggregating results.
-
----
 
 ## Table of Contents
 
